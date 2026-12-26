@@ -20,18 +20,35 @@ students have build time with more experienced members avaiable to answer
 questions.
 
 ## Week-by-week
+### Fall
 | Week     | Topic | Column 3 |
 |----------|----------|----------|
-| Row 1    | --- | Text     |
-| Row 2    | --- | Text     |
-| Row 3    | --- | Text     |
-| Row 4    | Basic Electronics     | Text     |
-| Row 5    | Microcontroller     | Text     |
-| Row 6    | CAD     | Text     |
-| Row 7    | 3D Printing     | Text     |
-| Row 8    | Soldering + Project Design Considerations     | Text     |
-| Row 9    | Text     | Text     |
-| Row 10   | Text     | Text     |
+| 1    | --- | Text     |
+| 2    | --- | Text     |
+| 3    | --- | Text     |
+| 4    | Basic Electronics     | Text     |
+| 5    | Microcontroller     | Text     |
+| 6    | CAD     | Text     |
+| 7    | 3D Printing     | Text     |
+| 8    | Soldering + Project Design Considerations     | Text     |
+| 9    | Text     | Text     |
+| 10 (Finals)   | Text     | Text     |
+
+### Winter
+| Week     | Topic | Column 3 |
+|----------|----------|----------|
+| 1    | --- | Text     |
+| 2    | --- | Text     |
+| 3    | --- | Text     |
+| 4    | Basic Electronics     | Text     |
+| 5    | Microcontroller     | Text     |
+| 6    | CAD     | Text     |
+| 7    | 3D Printing     | Text     |
+| 8    | Soldering + Project Design Considerations     | Text     |
+| 9    | Text     | Text     |
+| 10 (Finals)   | Text     | Text     |
+
+
 
 ## Bonus resources
 

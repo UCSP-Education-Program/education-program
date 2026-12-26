@@ -1,7 +1,8 @@
 [book]
 title = "UCSP Education Program"
-authors = []
+authors = ["Zumi Riekse", "Larry Li"]
 language = "en"
 
 [output.html]
+sidebar-header-nav = false
 site-url = "/education-program/"
