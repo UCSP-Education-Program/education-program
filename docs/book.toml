@@ -2,3 +2,6 @@
 title = "UCSP Education Program"
 authors = []
 language = "en"
+
+[output.html]
+site-url = "/education-program/"
