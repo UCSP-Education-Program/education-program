@@ -2,6 +2,9 @@
 
 - [Course Outline](./course_outline.md)
 - [Design Overview](./design.md)
+- [Launch Logistics](./logistics.md)
+- [Cost Overview](./cost.md)
+
 # Fall
 - [Basic Electronics](./basic_electronics.md)
 - [Microcontrollers](./microcontrollers.md)
